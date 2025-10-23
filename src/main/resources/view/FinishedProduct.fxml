@@ -1,0 +1,69 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.*?>
+<?import javafx.scene.image.Image?>
+<?import javafx.scene.image.ImageView?>
+<?import javafx.scene.layout.AnchorPane?>
+<?import javafx.scene.text.Font?>
+
+<AnchorPane fx:id="anchorPane" prefHeight="662.0" prefWidth="790.0" xmlns="http://javafx.com/javafx/23.0.1" xmlns:fx="http://javafx.com/fxml/1" fx:controller="lk.ijse.teafactory.Controller.FinishedProductPageController">
+   <children>
+      <ImageView fitHeight="850.0" fitWidth="1091.0" layoutY="7.0" pickOnBounds="true" preserveRatio="true">
+         <image>
+            <Image url="@../Images/WhatsApp%20Image%202025-06-04%20at%201.38.37%20PM.jpeg" />
+         </image>
+      </ImageView>
+
+      <!-- Labels and TextFields -->
+      <Label fx:id="lblId" layoutX="70.0" layoutY="64.0" prefHeight="18.0" prefWidth="102.0" text="Finished ID">
+         <font><Font name="System Bold" size="13.0"/></font>
+      </Label>
+      <Label fx:id="lblName" layoutX="70.0" layoutY="111.0" text="Finished Name">
+         <font><Font name="System Bold" size="13.0"/></font>
+      </Label>
+      <Label fx:id="lblnumber" layoutX="71.0" layoutY="156.0" text="Batch Number">
+         <font><Font name="System Bold" size="13.0"/></font>
+      </Label>
+      <Label fx:id="lblquantity" layoutX="70.0" layoutY="202.0" text="Quantity">
+         <font><Font name="System Bold" size="13.0"/></font>
+      </Label>
+      <Label fx:id="lblDate" layoutX="71.0" layoutY="250.0" text="Expiry Date">
+         <font><Font name="System Bold" size="13.0"/></font>
+      </Label>
+      <Label fx:id="lblfishedid" layoutX="195.0" layoutY="64.0" prefHeight="18.0" prefWidth="162.0" />
+
+      <TextField fx:id="txtId" layoutX="195.0" layoutY="60.0"/>
+      <TextField fx:id="txtName" layoutX="195.0" layoutY="107.0"/>
+      <TextField fx:id="txtnumber" layoutX="195.0" layoutY="152.0"/>
+      <TextField fx:id="txtquantity" layoutX="195.0" layoutY="198.0"/>
+      <TextField fx:id="txtDate" layoutX="195.0" layoutY="246.0"/>
+
+      <!-- Buttons -->
+      <Button fx:id="btnreport" layoutX="58.0" layoutY="320.0" mnemonicParsing="false" onAction="#GoToreportOnAction" style="-fx-background-color: #E0B0FF;" text="Generate Report">
+         <font><Font name="System Bold Italic" size="13.0"/></font>
+      </Button>
+      <Button fx:id="btnresert" layoutX="242.0" layoutY="320.0" mnemonicParsing="false" onAction="#GoTorresertOnAction" style="-fx-background-color: #873260;" text="Reset">
+         <font><Font name="System Bold Italic" size="13.0"/></font>
+      </Button>
+      <Button fx:id="btndelete" layoutX="391.0" layoutY="320.0" mnemonicParsing="false" onAction="#GoTodeleteOnAction" style="-fx-background-color: red;" text="Delete">
+         <font><Font name="System Bold Italic" size="13.0"/></font>
+      </Button>
+      <Button fx:id="btnupdate" layoutX="514.0" layoutY="320.0" mnemonicParsing="false" onAction="#GoToupdateOnAction" style="-fx-background-color: green;" text="Update">
+         <font><Font name="System Bold Italic" size="13.0"/></font>
+      </Button>
+      <Button fx:id="btnsave" layoutX="643.0" layoutY="320.0" mnemonicParsing="false" onAction="#GoTosaveOnAction" style="-fx-background-color: blue;" text="Save">
+         <font><Font name="System Bold Italic" size="13.0"/></font>
+      </Button>
+
+      <!-- TableView -->
+      <TableView fx:id="tbTable" layoutX="79.0" layoutY="388.0" prefHeight="200.0" prefWidth="653.0">
+         <columns>
+            <TableColumn fx:id="tbid" prefWidth="109.0" text="Finished ID"/>
+            <TableColumn fx:id="tbname" prefWidth="124.0" text="Finished Name"/>
+            <TableColumn fx:id="tbnumber" prefWidth="139.0" text="Batch Number"/>
+            <TableColumn fx:id="tbqty" prefWidth="132.0" text="Quantity"/>
+            <TableColumn fx:id="tbdate" prefWidth="162.0" text="Expiry Date"/>
+         </columns>
+      </TableView>
+   </children>
+</AnchorPane>
