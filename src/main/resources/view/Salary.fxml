@@ -1,0 +1,120 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.Button?>
+<?import javafx.scene.control.DatePicker?>
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.control.TableColumn?>
+<?import javafx.scene.control.TableView?>
+<?import javafx.scene.control.TextField?>
+<?import javafx.scene.image.Image?>
+<?import javafx.scene.image.ImageView?>
+<?import javafx.scene.layout.AnchorPane?>
+<?import javafx.scene.layout.ColumnConstraints?>
+<?import javafx.scene.layout.GridPane?>
+<?import javafx.scene.layout.RowConstraints?>
+<?import javafx.scene.layout.VBox?>
+<?import javafx.scene.text.Font?>
+
+<AnchorPane fx:id="anchorpane" prefHeight="662.0" prefWidth="790.0" style="-fx-background-color: #f8f9fa;" xmlns="http://javafx.com/javafx/23.0.1" xmlns:fx="http://javafx.com/fxml/1" fx:controller="lk.ijse.teafactory.Controller.SalaryPageController">
+
+   <VBox layoutX="50" layoutY="30" spacing="15" />
+   <ImageView fitHeight="850.0" fitWidth="1091.0" layoutX="8.0" layoutY="6.0" pickOnBounds="true" preserveRatio="true">
+      <image>
+         <Image url="@../Images/WhatsApp%20Image%202025-06-04%20at%201.38.37%20PM.jpeg" />
+      </image>
+   </ImageView>
+   <GridPane hgap="10" layoutX="150.0" layoutY="140.0" prefHeight="215.0" prefWidth="400.0" vgap="10">
+      <columnConstraints>
+         <ColumnConstraints halignment="RIGHT" />
+         <ColumnConstraints prefWidth="300" />
+      </columnConstraints>
+      <rowConstraints>
+         <RowConstraints />
+         <RowConstraints />
+         <RowConstraints />
+         <RowConstraints />
+         <RowConstraints />
+         <RowConstraints />
+      </rowConstraints>
+      <children>
+         <Label fx:id="lblemployee" prefHeight="18.0" prefWidth="107.0" text="Employee ID:" GridPane.columnIndex="0" GridPane.rowIndex="0">
+            <font>
+               <Font name="System Bold" size="13.0" />
+            </font>
+         </Label>
+         <TextField fx:id="txtEmployeeId" promptText="Enter Employee ID" GridPane.columnIndex="1" GridPane.rowIndex="0" />
+         <Label fx:id="lblbasic" prefHeight="18.0" prefWidth="103.0" text="Basic Salary:" GridPane.columnIndex="0" GridPane.rowIndex="1">
+            <font>
+               <Font name="System Bold" size="13.0" />
+            </font>
+         </Label>
+         <TextField fx:id="txtBasicSalary" promptText="Enter Basic Salary" GridPane.columnIndex="1" GridPane.rowIndex="1" />
+         <Label fx:id="lblbonuses" prefHeight="18.0" prefWidth="99.0" text="Bonuses:" GridPane.columnIndex="0" GridPane.rowIndex="2">
+            <font>
+               <Font name="System Bold" size="13.0" />
+            </font>
+         </Label>
+         <TextField fx:id="txtBonuses" promptText="Enter Bonuses" GridPane.columnIndex="1" GridPane.rowIndex="2" />
+         <Label fx:id="lbldeduction" prefHeight="18.0" prefWidth="103.0" text="Deductions:" GridPane.columnIndex="0" GridPane.rowIndex="3">
+            <font>
+               <Font name="System Bold" size="13.0" />
+            </font>
+         </Label>
+         <TextField fx:id="txtDeductions" promptText="Enter Deductions" GridPane.columnIndex="1" GridPane.rowIndex="3" />
+         <Label fx:id="lblpay" prefHeight="18.0" prefWidth="102.0" text="Net Pay:" GridPane.columnIndex="0" GridPane.rowIndex="4">
+            <font>
+               <Font name="System Bold" size="13.0" />
+            </font>
+         </Label>
+         <TextField fx:id="txtNetPay" editable="false" promptText="Calculated Automatically" GridPane.columnIndex="1" GridPane.rowIndex="4" />
+         <Label fx:id="lbldate" prefHeight="18.0" prefWidth="101.0" text="Payment Date:" GridPane.columnIndex="0" GridPane.rowIndex="5">
+            <font>
+               <Font name="System Bold" size="13.0" />
+            </font>
+         </Label>
+         <DatePicker fx:id="paymentDatePicker" GridPane.columnIndex="1" GridPane.rowIndex="5" />
+      </children>
+   </GridPane>
+   <Label fx:id="lblsalary" layoutX="150.0" layoutY="106.0" prefHeight="18.0" prefWidth="84.0" text="Salary ID">
+      <font>
+         <Font name="System Bold" size="13.0" />
+      </font>
+   </Label>
+   <Label fx:id="lblid" layoutX="257.0" layoutY="106.0" prefHeight="18.0" prefWidth="132.0" />
+   <Button fx:id="btnreport" layoutX="132.0" layoutY="394.0" mnemonicParsing="false" onAction="#GoToreportOnAction" style="-fx-background-color: #E0B0FF;" text="Genarate Report">
+      <font>
+         <Font name="System Bold Italic" size="13.0" />
+      </font>
+   </Button>
+   <Button fx:id="btnresert" layoutX="315.0" layoutY="394.0" mnemonicParsing="false" onAction="#GoToresertOnAction" style="-fx-background-color: #873260;" text="Resert">
+      <font>
+         <Font name="System Bold Italic" size="13.0" />
+      </font>
+   </Button>
+   <Button fx:id="btndalete" layoutX="445.0" layoutY="394.0" mnemonicParsing="false" onAction="#GoTodeleteOnAction" style="-fx-background-color: red;" text="Delete">
+      <font>
+         <Font name="System Bold Italic" size="13.0" />
+      </font>
+   </Button>
+   <Button fx:id="btnupdate" layoutX="585.0" layoutY="394.0" mnemonicParsing="false" onAction="#GoToupdateOnAction" style="-fx-background-color: green;" text="Update">
+      <font>
+         <Font name="System Bold Italic" size="13.0" />
+      </font>
+   </Button>
+   <Button fx:id="btnsave" layoutX="726.0" layoutY="394.0" mnemonicParsing="false" onAction="#GoTosaveOnAction" style="-fx-background-color: blue;" text="Save">
+      <font>
+         <Font name="System Bold Italic" size="13.0" />
+      </font>
+   </Button>
+   <TableView fx:id="Table" layoutX="90.0" layoutY="448.0" prefHeight="261.0" prefWidth="714.0">
+     <columns>
+       <TableColumn fx:id="colsalary" prefWidth="82.0" text="Salary ID" />
+       <TableColumn fx:id="colemployee" prefWidth="102.0" text="Employee ID:" />
+         <TableColumn fx:id="colbasic" prefWidth="106.0" text="Basic Salary:" />
+         <TableColumn fx:id="colbonuse" prefWidth="101.0" text="Bonuses:" />
+         <TableColumn fx:id="coldeduction" prefWidth="105.0" text="Deductions:" />
+         <TableColumn fx:id="colpay" prefWidth="100.0" text="Net Pay:" />
+         <TableColumn fx:id="coldate" prefWidth="117.0" text="Payment Date:" />
+     </columns>
+   </TableView>
+</AnchorPane>

@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.Button?>
+<?import javafx.scene.effect.BoxBlur?>
+<?import javafx.scene.image.Image?>
+<?import javafx.scene.image.ImageView?>
+<?import javafx.scene.layout.AnchorPane?>
+
+<AnchorPane fx:id="anchorpane" prefHeight="1000.0" prefWidth="1850.0" style="-fx-background-color: #ed#0BDA51e8d0;" xmlns="http://javafx.com/javafx/23.0.1" xmlns:fx="http://javafx.com/fxml/1" fx:controller="lk.ijse.teafactory.Controller.DashboardController">
+   <children>
+      <AnchorPane fx:id="ancMain" layoutX="422.0" layoutY="-1.0" prefHeight="850.0" prefWidth="1091.0" style="-fx-background-color: #A8C3BC;" />
+      <ImageView fitHeight="750.0" fitWidth="700.0" pickOnBounds="true" preserveRatio="true">
+         <image>
+            <Image url="@../Images/Green%20Modern%20Indonesia%20Restaurant%20Dinner%20Promotion%20Instagram%20Story.png" />
+         </image>
+         <effect>
+            <BoxBlur width="0.0" />
+         </effect>
+      </ImageView>
+      <Button fx:id="order" layoutX="97.0" layoutY="173.0" mnemonicParsing="false" onAction="#GoToOrderOnAction" prefHeight="26.0" prefWidth="211.0" text="Order Management" />
+      <Button fx:id="customer" layoutX="98.0" layoutY="255.0" mnemonicParsing="false" onAction="#GoToCustomerOnAction" prefHeight="26.0" prefWidth="210.0" text="Customer Management" />
+      <Button fx:id="employee" layoutX="97.0" layoutY="333.0" mnemonicParsing="false" onAction="#GoToEmployeeOnAction" prefHeight="26.0" prefWidth="212.0" text="Employeedashboard" />
+      <Button fx:id="product" layoutX="97.0" layoutY="411.0" mnemonicParsing="false" onAction="#GoToProductOnAction" prefHeight="26.0" prefWidth="213.0" text="FinishedProduct Management" />
+      <Button fx:id="Inventory" layoutX="98.0" layoutY="500.0" mnemonicParsing="false" onAction="#GoToInventoryOnAction" prefHeight="20.0" prefWidth="210.0" text="Inventory Management" />
+      <Button fx:id="Cashier" layoutX="99.0" layoutY="571.0" mnemonicParsing="false" onAction="#GoToCashierOnAction" prefHeight="20.0" prefWidth="210.0" text="Cashier Management" />
+      <Button layoutX="7.0" layoutY="683.0" mnemonicParsing="false" style="-fx-background-color: #EED9C4;" text="Back" />
+   </children>
+</AnchorPane>

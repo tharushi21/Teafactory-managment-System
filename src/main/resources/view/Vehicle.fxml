@@ -1,0 +1,59 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.Button?>
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.control.TableColumn?>
+<?import javafx.scene.control.TableView?>
+<?import javafx.scene.control.TextField?>
+<?import javafx.scene.effect.MotionBlur?>
+<?import javafx.scene.image.Image?>
+<?import javafx.scene.image.ImageView?>
+<?import javafx.scene.layout.AnchorPane?>
+<?import javafx.scene.layout.HBox?>
+
+<AnchorPane prefHeight="662.0" prefWidth="790.0" style="-fx-background-color: white;" xmlns="http://javafx.com/javafx/23.0.1" xmlns:fx="http://javafx.com/fxml/1" fx:controller="lk.ijse.teafactory.Controller.VehiclePageController">
+   <children>
+      <HBox layoutX="14.0" layoutY="29.0" prefHeight="36.0" prefWidth="213.0" />
+      <ImageView fitHeight="850.0" fitWidth="1091.0" layoutX="6.0" pickOnBounds="true" preserveRatio="true">
+         <image>
+            <Image url="@../Images/WhatsApp%20Image%202025-06-05%20at%206.09.53%20AM.jpeg" />
+         </image>
+         <effect>
+            <MotionBlur radius="0.0" />
+         </effect>
+      </ImageView>
+      <HBox layoutX="24.0" layoutY="306.0" prefHeight="297.0" prefWidth="765.0">
+         <children>
+            <TableView fx:id="tbTable" prefHeight="297.0" prefWidth="764.0">
+               <columns>
+                  <TableColumn fx:id="tbid" prefWidth="161.0" text=" Vehicle_ID" />
+                  <TableColumn fx:id="tbtype" prefWidth="173.0" text="Vehicle_Type" />
+                  <TableColumn fx:id="tbname" prefWidth="215.0" text="Vehicle_Name " />
+                  <TableColumn fx:id="tbplate" minWidth="0.0" prefWidth="214.0" text="License_Plate " />
+               </columns>
+            </TableView>
+         </children>
+      </HBox>
+      <Label fx:id="lblvid" layoutX="61.0" layoutY="100.0" prefHeight="18.0" prefWidth="119.0" text=" Vehicle_ID" />
+      <Label fx:id="lblid" layoutX="173.0" layoutY="100.0" prefHeight="18.0" prefWidth="207.0" />
+      <Label fx:id="lbltype" layoutX="61.0" layoutY="144.0" prefHeight="18.0" prefWidth="120.0" text="Vehicle_Type" />
+      <HBox fx:id="hbox" layoutX="415.0" layoutY="91.0" prefHeight="36.0" prefWidth="339.0">
+         <children>
+            <Label fx:id="lblname" prefHeight="18.0" prefWidth="117.0" text="Vehicle_Name " />
+            <TextField fx:id="txtname" prefHeight="26.0" prefWidth="213.0" />
+         </children>
+      </HBox>
+      <TextField fx:id="txttype" layoutX="172.0" layoutY="140.0" prefHeight="26.0" prefWidth="208.0" />
+      <HBox fx:id="hbox" layoutX="415.0" layoutY="140.0" prefHeight="44.0" prefWidth="339.0">
+         <children>
+            <Label fx:id="lblplate" prefHeight="18.0" prefWidth="118.0" text="License_Plate" />
+            <TextField fx:id="txtplate" prefHeight="26.0" prefWidth="212.0" />
+         </children>
+      </HBox>
+      <Button fx:id="btnreport" layoutX="24.0" layoutY="248.0" mnemonicParsing="false" onAction="#GoToreportOnAction" style="-fx-background-color: #E0B0FF;" text="Genarate Report" />
+      <Button fx:id="btnresert" layoutX="204.0" layoutY="248.0" mnemonicParsing="false" onAction="#GoToresertOnAction" style="-fx-background-color: #873260;" text="Resert" />
+      <Button fx:id="btndalete" layoutX="322.0" layoutY="248.0" mnemonicParsing="false" onAction="#GoTodeleteOnAction" style="-fx-background-color: red;" text="Delete" />
+      <Button fx:id="btnupdate" layoutX="461.0" layoutY="248.0" mnemonicParsing="false" onAction="#GoToupdateOnAction" style="-fx-background-color: green;" text="Update" />
+      <Button fx:id="btnsave" layoutX="623.0" layoutY="248.0" mnemonicParsing="false" onAction="#GoTosaveOnAction" style="-fx-background-color: blue;" text="Save" />
+   </children>
+</AnchorPane>

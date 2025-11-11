@@ -1,0 +1,41 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.Button?>
+<?import javafx.scene.effect.MotionBlur?>
+<?import javafx.scene.image.Image?>
+<?import javafx.scene.image.ImageView?>
+<?import javafx.scene.layout.AnchorPane?>
+<?import javafx.scene.text.Font?>
+
+<AnchorPane prefHeight="400.0" prefWidth="600.0" xmlns="http://javafx.com/javafx/23.0.1" xmlns:fx="http://javafx.com/fxml/1" fx:controller="lk.ijse.teafactory.Controller.Idashboardpagecontroller">
+   <children>
+      <AnchorPane fx:id="anc" prefHeight="843.0" prefWidth="1081.0">
+         <children>
+            <ImageView fx:id="image" fitHeight="843.0" fitWidth="1081.0" layoutX="6.0" layoutY="7.0" pickOnBounds="true" preserveRatio="true">
+               <image>
+                  <Image url="@../Images/WhatsApp%20Image%202025-06-06%20at%201.45.26%20AM.jpeg" />
+               </image>
+               <effect>
+                  <MotionBlur radius="0.0" />
+               </effect>
+            </ImageView>
+            <Button fx:id="btninventory" layoutX="331.0" layoutY="228.0" mnemonicParsing="false" onAction="#GoToInventoryOnAction" prefHeight="40.0" prefWidth="150.0" style="-fx-background-color: #F88379;" text="Inventory">
+               <font>
+                  <Font name="System Bold" size="19.0" />
+               </font>
+            </Button>
+            <Button fx:id="btnstock" layoutX="331.0" layoutY="310.0" mnemonicParsing="false" onAction="#GoToStockOnAction" prefHeight="40.0" prefWidth="150.0" style="-fx-background-color: #F88379;" text="Stock">
+               <font>
+                  <Font name="System Bold" size="19.0" />
+               </font>
+            </Button>
+            <Button fx:id="btnsupplier" layoutX="331.0" layoutY="382.0" mnemonicParsing="false" onAction="#GoToSupplierOnAction" prefHeight="40.0" prefWidth="150.0" style="-fx-background-color: #F88379;" text="Supplier">
+               <font>
+                  <Font name="System Bold Italic" size="19.0" />
+               </font>
+            </Button>
+            <Button layoutX="78.0" layoutY="546.0" mnemonicParsing="false" onAction="#GoToBackOnAction" text="Back" />
+         </children>
+      </AnchorPane>
+   </children>
+</AnchorPane>
